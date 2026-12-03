@@ -8,9 +8,9 @@ Entry for [One Line Only: The Late-for-Work Excuse Contest](https://make.fun/bou
 
 ## The excuse
 
-> Sorry I'm late — I got into a staring contest with a goose on the way here, and I refuse to lose to a goose.
+> Sorry I'm late — a goose challenged me to a staring contest on the way here, and I refuse to lose to a goose.
 
-108 characters. A concrete detail (the goose), an absurd escalation (a staring contest), and a straight-faced refusal to back down — said out loud at the office door, no traffic, no alarm, no flat tyre.
+109 characters. A concrete detail (the goose), an absurd escalation (a staring contest the goose started), and a straight-faced refusal to back down — said out loud at the office door, no traffic, no alarm, no flat tyre.
 
 ## How it works
 

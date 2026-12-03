@@ -7,7 +7,7 @@ Deterministic, stdlib only, no network.
 
 import os
 
-EXCUSE = "Sorry I'm late — I got into a staring contest with a goose on the way here, and I refuse to lose to a goose."
+EXCUSE = "Sorry I'm late — a goose challenged me to a staring contest on the way here, and I refuse to lose to a goose."
 
 
 def main() -> None:
